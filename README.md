@@ -88,7 +88,6 @@ git branch --delete namabranch
 
 ## Diagram Multiple Branch
 [https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_27#slide=id.gef01bcb1a0_0_27](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_27#slide=id.gef01bcb1a0_0_27)
->>>>>>> feature/1
 
 
 ## Tugas
