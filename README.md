@@ -78,6 +78,28 @@ git branch --delete namabranch
 
 ---
 
+# Multiple Branch
+## Multiple Branch
+- Pada kenyataannya, saat membuat aplikasi, branch biasanya akan dibuat banyak sekali
+- Git mendukung multiple branch, artinya sebanyak apapun branch yang kita buat, Git bisa menanganinya dengan baik
+
+## Tugas
+- Buatlah 4 branch: feature/1, feature/2, feature/3, feature/4
+
+## Diagram Multiple Branch
+[https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_27#slide=id.gef01bcb1a0_0_27](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_27#slide=id.gef01bcb1a0_0_27)
+>>>>>>> feature/1
+
+
+## Tugas
+- Lalu di tiap branch lakukan commit untuk perubahan file :
+- feature/1 untuk file1.txt
+- feature/2 untuk file2.txt
+- feature/3 untuk file3.txt
+- feature/4 untuk file4.txt
+
+---
+
 # Merge
 ## Merge
 - Merge adalah proses dimana kita melakukan penggabungan dua buah branch
@@ -106,9 +128,4 @@ contoh di file :
 - []()
 
 
-
-
-
-
-
-
+---
