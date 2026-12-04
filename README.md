@@ -20,3 +20,65 @@
 ## Diagram Branch
 [https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gddf89f6fce_0_5#slide=id.gddf89f6fce_0_5](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gddf89f6fce_0_5#slide=id.gddf89f6fce_0_5)
 
+# Branch
+## Melihat Branch Saat Ini
+- Secara default, Git pasti akan membuat branch utama, biasanya master atau main
+- Untuk melihat nama branch saat ini, kita bisa gunakan perintah :
+```git
+git branch --show-current
+```
+
+## Membuat Branch
+- Untuk membuat branch baru, caranya sangat mudah, kita bisa gunakan perintah :
+```git
+git branch namabranchbaru
+```
+- Saat kita buat branch baru, secara otomatis branch baru akan dimulai dari posisi branch kita saat ini, jika misal kita membuat branch baru ketika posisi kita sedang di branch master, maka branch baru tersebut akan dibuat dari branch master
+
+## Diagram Membuat Branch Baru
+[https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_10#slide=id.gef01bcb1a0_0_10](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_10#slide=id.gef01bcb1a0_0_10)
+
+
+## Melihat Semua Branch
+Untuk melihat semua branch yang ada di Repository kita, kita bisa gunakan perintah :
+```git
+git branch --list
+```
+Atau lebih singkat :
+```
+git branch
+```
+
+
+## Pindah ke Branch Lain
+Setelah kita membuat branch baru, kita tidak secara otomatis akan pindah branch
+Untuk pindah ke branch lain, kita perlu lakukan secara manual
+Caranya kita bisa gunakan perintah :
+```
+git switch namabranch
+git checkout namabranch
+```
+
+## Mengubah Nama Branch
+Jika kita melakukan kesalahan pembuatan nama branch, kita juga bisa lakukan perubahan nama branch
+Namun untuk melakukannya, kita perlu pindah terlebih dahulu ke branch yang ingin kita ubah namanya
+Setelah pindah, kita bisa gunakan perintah :
+```
+git branch -m namabranchbaru
+```
+
+## Menghapus Branch
+Jika sebuah branch sudah tidak digunakan lagi, idealnya kita perlu menghapus branch tersebut
+Untuk menghapus branch, kita perlu keluar terlebih dahulu dari branch tersebut
+Lalu gunakan perintah :
+```
+git branch -d namabranch
+git branch --delete namabranch
+```
+
+
+
+
+
+
+
