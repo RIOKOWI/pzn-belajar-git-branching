@@ -76,6 +76,36 @@ git branch -d namabranch
 git branch --delete namabranch
 ```
 
+---
+
+# Merge
+## Merge
+- Merge adalah proses dimana kita melakukan penggabungan dua buah branch
+- Merge biasanya dilakukan setelah kita selesai membuat kode program di sebuah branch, dan ingin menggabungkan fitur tersebut ke branch lain, misal ke branch utama
+- Saat kita melakukan merge, branch tidak akan dihapus, artinya kita masih tetap bisa melakukan commit di branch yang ada
+- Jika kita ingin menghapus branch yang sudah di merge, kita perlu lakukan secara manual
+
+## Melakukan Merge
+- Untuk melakukan merge, pertama kita perlu pindah ke branch dimana kita lokasi merge akan dilakukan
+- Selanjutnya gunakan perintah :
+```
+git merge namabranch
+```
+- Artinya branch dari namabranch akan di merge ke dalam branch saat ini kita berada
+
+## Diagram Merge
+[https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_56#slide=id.gef01bcb1a0_0_56](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_56#slide=id.gef01bcb1a0_0_56)
+
+## Tugas
+- Merge branch feature/1, feature/2, feature/3 dan feature/4 ke branch master
+
+## Diagram Merge
+[https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_67#slide=id.gef01bcb1a0_0_67](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_67#slide=id.gef01bcb1a0_0_67)
+
+contoh di file :
+- []()
+
+
 
 
 
