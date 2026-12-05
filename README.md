@@ -292,7 +292,7 @@ git tag --delete namatag
 - Silahkan hapus tag untuk versi rilis 1.0.1
 
 contoh di file :
-- []()
+- [version.txt](version.txt)
 
 ---
 
