@@ -489,4 +489,12 @@ contoh di file :
 - [https://trunkbaseddevelopment.com/](https://trunkbaseddevelopment.com/)
 - biasanya company yang sudah percaya quality developernya
 
+--- 
+
+# Forking Workflow
+## Forking Workflow
+
+- Forking workflow merupakan salah satu strategi git branching yang populer dalam project OpenSource
+- Forking adalah mekanisme menduplikasi repository, biasanya hal ini dilakukan karena contributor tidak memiliki akses untuk melakukan perubahan ke repository utama
+- [https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
 
