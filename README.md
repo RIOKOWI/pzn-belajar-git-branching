@@ -399,7 +399,6 @@ git rebase master
 - Artinya kita melakukan rebase semua commit di master ke branch develop
 
 
-
 ## Tugas
 - Pindah ke branch feature/rebase
 - Lakukan rebase dengan branch master
@@ -416,6 +415,43 @@ git rebase master
 - Rebase akan terlihat sangat rapih, karena timeline nya seakan terlihat hanya ada satu timeline pada Repository
 - Namun, rebase sebenarnya secara otomatis menulis ulang semua commit yang kita lakukan, dalam artian commit id pasti berubah, artinya semua referensi ke commit id sebelum-sebelumnya akan rusak dan hilang
 - Tidak ada mana yang lebih baik, semua tergantung kebutuhan
+
+contoh di file :
+- [file1.txt](file1.txt)
+- [file2.txt](file2.txt)
+- [file3.txt](file3.txt)
+
+---
+
+
+# Squash
+## Squash
+- Saat kita melakukan merge atau rebase, semua commit history akan tetap ada
+- Jadi kita kita di branch tersebut melakukan commit sebanyak 10 kali, ketika kita lakukan merge atau rebase, maka 10 commit tersebut akan tetap ada
+- Kadang ada kasus dimana kita ingin melakukan penggabungan commit tersebut menjadi 1 commit saja, hal ini dinamakan Squash
+- Squash akan membuat 10 commit history tersebut menjadi 1 commit, dimana semua 10 perubahan tersebut akan digabungkan menjadi 1 commit saja
+
+
+## Diagram Merge Tanpa Squash
+[https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_159#slide=id.gef901ed177_0_159](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_159#slide=id.gef901ed177_0_159)
+
+
+## Diagram Merge Menggunakan Squash
+[https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_164#slide=id.gef901ed177_0_164](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_164#slide=id.gef901ed177_0_164)
+
+
+## Melakukan Squash
+- Squash bisa dilakukan ketika merge atau ketika rebase
+- Untuk melakukan squash ketika merge, kita bisa gunakan perintah :
+```
+git merge --squash namabranch
+```
+
+## Tugas
+- Di branch master, buat branch feature/merge-squash 
+- Di branch master, buat perubahan file version.txt
+- Di branch feature/merge-squash, buat commit file 1 dan file 2
+- Di branch master, merge dengan branch feature/merge-squash menggunakan squash
 
 contoh di file :
 - []()
