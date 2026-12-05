@@ -474,3 +474,11 @@ contoh di file :
 - Forking Workflow
 
 ---
+
+# Gitflow Workflow
+## Gitflow
+- Gitflow adalah strategi git branching yang paling tua dan paling banyak diadopsi
+- [https://nvie.com/posts/a-successful-git-branching-model/](https://nvie.com/posts/a-successful-git-branching-model/)
+
+
+
