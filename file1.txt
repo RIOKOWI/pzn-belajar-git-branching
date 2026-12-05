@@ -1,0 +1,8 @@
+branch feature/1
+feature a
+feature b
+feature c
+dev stash
+feature 
+rebase
+squash
