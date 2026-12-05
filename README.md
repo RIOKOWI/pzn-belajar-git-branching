@@ -123,6 +123,72 @@ git merge namabranch
 ## Diagram Merge
 [https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_67#slide=id.gef01bcb1a0_0_67](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef01bcb1a0_0_67#slide=id.gef01bcb1a0_0_67)
 
+## Graph Log
+- Lihat log git dalam bentuk graph menggunakan perintah :
+```
+git log --oneline --graph
+```
+*   062e41f (HEAD -> dev, origin/dev) Merge branch 'feature/2' into dev
+|\  
+| * 7aca892 (origin/feature/4, feature/4, feature/2) feat(branch): task feature/4
+| * 683810f (origin/feature/3, feature/3) feat(branch): task feature/3
+| * 46d5fbe (origin/feature/2) feat(branch): task feature/2
+* | 581f978 fix(merge): resolve merge conf
+* | 632454d Merge branch 'feature/1' into dev
+|\| 
+| * 9a4531b (origin/feature/1, feature/1) feat(branch): task feature/1
+* | 8e71a00 docs(merge): what is, how to & tasks of merge
+|/  
+* 131458d docs(branch): what is & how to create, see all, switch, rename, & delete branch
+* 2892c91 docs(branching): what is & when to use branching?
+* c805e2b (origin/main, origin/HEAD, main) Initial commit
+
+contoh di file :
+- [file1.txt](file1.txt)
+- [file2.txt](file2.txt)
+- [file3.txt](file3.txt)
+- [file4.txt](file4.txt)
+
+
+---
+
+
+# Merge Conflict
+## Merge Conflict
+- Dalam pembuatan aplikasi, biasanya setiap programmer akan melakukan penambahkan kode program di Repository secara parallel
+- Biasanya tiap programmer akan membuat branch masing-masing
+- Dan tidak bisa dihindari, kadang programmer akan melakukan perubahan pada kode file yang sama di branch berbeda
+- Dan biasanya ketika melakukan merge, akan terjadi yang namanya conflict
+- Hal ini disebabkan, satu file diubah di branch yang berbeda, sehingga ketika di merge, kita perlu melakukan yang namanya Merge Conflict
+
+## Tugas
+- Buat dua branch dari branch utama
+- Branch feature/a mengubah file 1 dan file 2
+- Branch feature/b mengubah file 1 dan file 3
+- Merge branch feature/a ke  branch utama
+- Merge branch feature/b ke branch utama, hal ini akan memicu conflict
+
+## Membatalkan Conflict
+- Jika terjadi conflict, maka kita wajib memperbaikinya terlebih dahulu
+- Semua perubahan yang tidak konflik akan secara otomatis berada di Staging Index
+- Sedangkan perubahan yang konflik akan secara otomatis berada di Working Directory
+- Jika kita ingin membatalkan merge, kita bisa gunakan perintah :
+```
+git merge --abort
+```
+- Secara otomatis semua perubahan di branch yang ingin kita merge akan dihapus
+
+## Memperbaiki Conflict
+- Saat terjadi conflict, tidak ada cara otomatis memperbaikinya
+- Kita perlu memperbaiki conflict secara manual
+- Dan jika perbaikan conflict sudah dilakukan, maka kita perlu melakukan commit perubahan tersebut 
+
+## File Conflict
+
+
+## Diagram Merge Conflict
+[https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gebf371dc6c_0_15#slide=id.gebf371dc6c_0_15](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gebf371dc6c_0_15#slide=id.gebf371dc6c_0_15)
+
 contoh di file :
 - []()
 
