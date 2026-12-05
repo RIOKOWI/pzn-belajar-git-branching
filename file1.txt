@@ -4,4 +4,4 @@ feature b
 feature c
 dev stash
 feature 
-
+rebase
