@@ -184,6 +184,18 @@ git merge --abort
 - Dan jika perbaikan conflict sudah dilakukan, maka kita perlu melakukan commit perubahan tersebut 
 
 ## File Conflict
+branch feature/1
+<<<<<<< HEAD <!-- perubahan saat ini  -->
+feature a
+======= <!-- pemisah -->
+feature b 
+>>>>>>> feature/b <!-- perubahan yang akan datang dan conflict dengan perubahan yang sudah ada -->
+
+- kalo ingin gabung perubahan yang ada dan yang akan datang(conflict) hapus bagian:
+<<<<<<< HEAD 
+======= 
+>>>>>>> feature/b 
+
 
 
 ## Diagram Merge Conflict
