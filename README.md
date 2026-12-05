@@ -357,10 +357,39 @@ git stash clear
 - Commit perubahan di branch
 
 contoh di file :
-- []()
+- [file1.txt](file1.txt)
+- [file2.txt](file2.txt)
 
 ---
 
+# Rebase
+## Rebase
+- Sebelumnya untuk menggabungkan dua buah branch, kita sudah belajar yang namanya merge
+- Sekarang kita akan bahas tentang cara lain menggabungkan dua buah branch, yaitu rebase
+- Rebase agak sedikit kompleks, jadi kita akan coba bahas secara visual
 
+## Diagram Merge Branch
+[https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_66#slide=id.gef901ed177_0_66](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_66#slide=id.gef901ed177_0_66)
 
+## Diagram Rebase Branch
+[https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_70#slide=id.gef901ed177_0_70](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_70#slide=id.gef901ed177_0_70)
 
+## Tugas
+- Pindah ke branch feature/rebase
+- Lakukan rebase dengan branch master
+
+## Merge Branch
+- Setelah melakukan rebase, bukan berarti branch yang di rebase sekarang posisinya ada di branch yang melakukan rebase, posisinya tetap ada di commit terakhir di branch tersebut
+- Seperti yang terlihat pada gambar Diagram Rebase Branch
+- Agar posisinya sama dengan branch yang melakukan rebase, kita bisa menggunakan perintah merge
+
+## Diagram Setelah Merge
+[https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_98#slide=id.gef901ed177_0_98](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_98#slide=id.gef901ed177_0_98)
+
+## Merge vs Rebase
+- Rebase akan terlihat sangat rapih, karena timeline nya seakan terlihat hanya ada satu timeline pada Repository
+- Namun, rebase sebenarnya secara otomatis menulis ulang semua commit yang kita lakukan, dalam artian commit id pasti berubah, artinya semua referensi ke commit id sebelum-sebelumnya akan rusak dan hilang
+- Tidak ada mana yang lebih baik, semua tergantung kebutuhan
+
+contoh di file :
+- []()
