@@ -5,3 +5,4 @@ feature c
 dev stash
 feature 
 rebase
+squash
