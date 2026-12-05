@@ -480,5 +480,13 @@ contoh di file :
 - Gitflow adalah strategi git branching yang paling tua dan paling banyak diadopsi
 - [https://nvie.com/posts/a-successful-git-branching-model/](https://nvie.com/posts/a-successful-git-branching-model/)
 
+---
+
+# Trunk Based Development
+## Trunk Based Development
+- Trunk Based Development sekarang merupakan salah satu strategi git branching yang sedang populer
+- Tujuan dari workflow ini adalah, sederhana dan deliver pekerjaan secepatnya
+- [https://trunkbaseddevelopment.com/](https://trunkbaseddevelopment.com/)
+- biasanya company yang sudah percaya quality developernya
 
 
