@@ -368,11 +368,37 @@ contoh di file :
 - Sekarang kita akan bahas tentang cara lain menggabungkan dua buah branch, yaitu rebase
 - Rebase agak sedikit kompleks, jadi kita akan coba bahas secara visual
 
+## Diagram Branch
+[https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_61#slide=id.gef901ed177_0_61](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_61#slide=id.gef901ed177_0_61)
+
+
+
 ## Diagram Merge Branch
 [https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_66#slide=id.gef901ed177_0_66](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_66#slide=id.gef901ed177_0_66)
 
 ## Diagram Rebase Branch
 [https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_70#slide=id.gef901ed177_0_70](https://docs.google.com/presentation/d/1bRS_nQh3oRvefwpoDJU8sfE70p2C9GTm5U4HANRX-Zk/edit?slide=id.gef901ed177_0_70#slide=id.gef901ed177_0_70)
+
+
+## Tugas
+- Di branch utama, buat branch feature/rebase
+- Di branch utama, ubah file1.txt lalu commit
+- Pindah ke branch feature/rebase
+- Di branch feature/rebase, ubah file2.txt lalu commit
+- Di branch feature/rebase, ubah file3.txt lalu commit
+
+## Melakukan Rebase
+- Untuk melakukan rebase, kita bisa lakukan perintah :
+```
+git rebase namabranch
+```
+- Jika sekarang kita ada di branch feature/rebase, lalu menggunakan perintah :
+```
+git rebase master
+```
+- Artinya kita melakukan rebase semua commit di master ke branch develop
+
+
 
 ## Tugas
 - Pindah ke branch feature/rebase
