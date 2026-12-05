@@ -454,4 +454,23 @@ git merge --squash namabranch
 - Di branch master, merge dengan branch feature/merge-squash menggunakan squash
 
 contoh di file :
-- []()
+- [Dockerfile](Dockerfile)
+- [version.txt](version.txt)
+- [file1.txt](file1.txt)
+- [file2.txt](file2.txt)
+
+---
+
+# Git Branching Strategy
+## Git Branching Strategy
+- Materi untuk Git Branching sebenarnya sudah selesai
+- Kita sudah mulai bisa menggunakan fitur branching untuk mulai membuat aplikasi kita
+- Namun sebelum selesai, kita akan bahas beberapa strategy Git Branching yang populer, yang bisa kita tiru ketika membuat aplikasi
+
+
+## Git Branching Strategy Populer
+- Gitflow Workflow
+- Trunk Based Development Workflow
+- Forking Workflow
+
+---
